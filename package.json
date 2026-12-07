@@ -1,0 +1,26 @@
+{
+  "name": "appcalor-collector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env.collector src/start.js",
+    "collector": "node --env-file-if-exists=.env.collector vendor/appcalor/scripts/collector.mjs",
+    "ui": "node --env-file-if-exists=.env.collector src/ui.js",
+    "demo": "node src/ui.js --demo",
+    "test": "node scripts/test.mjs",
+    "lint": "node scripts/check.mjs",
+    "build": "node scripts/check.mjs",
+    "verify:source": "node scripts/verify-source.mjs",
+    "test:mongo": "node --env-file-if-exists=.env.collector-test vendor/appcalor/scripts/verify-collector-mongo.mjs",
+    "archive": "node --env-file-if-exists=.env.collector vendor/appcalor/scripts/archive-sems.mjs"
+  },
+  "dependencies": {
+    "mongodb": "5.9.2",
+    "modbus-serial": "8.0.25",
+    "zod": "4.4.3"
+  }
+}

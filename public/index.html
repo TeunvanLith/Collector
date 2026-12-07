@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Collector - Status</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><main><header><div><h1>Collector</h1><p>Lokale uitlezing en opslag</p></div><button id="refresh" type="button">Vernieuwen</button></header>
+<p id="demo" class="notice" hidden>DEMO - voorbeeldgegevens. Er worden geen machines uitgelezen en geen databasegegevens gewijzigd.</p>
+<section aria-label="Processtatus"><h2>Proces</h2><p id="connection" role="status" aria-live="polite">Status ophalen...</p><p id="summary">Nog geen status ontvangen.</p><dl id="details"></dl></section>
+<section aria-label="Machines"><h2>Machines <span id="machine-count"></span></h2><p class="muted">Tellers sinds processtart. Een geslaagde uitlezing maakt oude meetwaarden niet automatisch actueel.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Machinestatus, horizontaal scrollbaar"><table><thead><tr><th scope="col">Project / machine</th><th scope="col">Laatste uitlezing</th><th scope="col">Laatste succes</th><th scope="col">Laatste meettijd</th><th scope="col">Goed / deels / fout</th><th scope="col">Gem. duur</th><th scope="col">Melding</th></tr></thead><tbody id="machines"></tbody></table></div><p id="empty">Nog geen machines zichtbaar.</p></section>
+<footer>Alleen-lezen - Vernieuwt iedere 5 seconden - Bij een heartbeat ouder dan 60 seconden is de collector niet bereikbaar.<br>Geen configuratie of machinebediening via deze pagina.</footer></main></body></html>
+

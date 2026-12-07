@@ -1,0 +1,7 @@
+node_modules/
+.env*
+!.env.collector.example
+!.env.collector-test.example
+.collector-buffer/
+*.log
+
